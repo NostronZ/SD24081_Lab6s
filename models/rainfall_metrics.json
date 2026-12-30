@@ -1,0 +1,111 @@
+{
+  "dataset": "weatherAUS.csv",
+  "original_rows": 145460,
+  "original_columns": 23,
+  "target": "RainTomorrow",
+  "target_missing": 3267,
+  "usable_rows": 142193,
+  "training_sample_rows": 20000,
+  "test_rows": 4000,
+  "selected_model": "Logistic Regression",
+  "candidates": {
+    "Baseline (no learning)": {
+      "cv_f1": 0.4382,
+      "accuracy": 0.78,
+      "precision": 0.39,
+      "recall": 0.5,
+      "f1": 0.4382
+    },
+    "Logistic Regression": {
+      "cv_f1": 0.7487,
+      "accuracy": 0.8435,
+      "precision": 0.788,
+      "recall": 0.7169,
+      "f1": 0.7419
+    },
+    "Random Forest": {
+      "cv_f1": 0.7066,
+      "accuracy": 0.8407,
+      "precision": 0.8096,
+      "recall": 0.6805,
+      "f1": 0.7129
+    }
+  },
+  "classes": [
+    "No",
+    "Yes"
+  ],
+  "confusion_matrix": [
+    [
+      2942,
+      178
+    ],
+    [
+      448,
+      432
+    ]
+  ],
+  "classification_report": {
+    "No": {
+      "precision": 0.8678466076696165,
+      "recall": 0.9429487179487179,
+      "f1-score": 0.9038402457757296,
+      "support": 3120.0
+    },
+    "Yes": {
+      "precision": 0.7081967213114754,
+      "recall": 0.4909090909090909,
+      "f1-score": 0.5798657718120805,
+      "support": 880.0
+    },
+    "accuracy": 0.8435,
+    "macro avg": {
+      "precision": 0.788021664490546,
+      "recall": 0.7169289044289044,
+      "f1-score": 0.741853008793905,
+      "support": 4000.0
+    },
+    "weighted avg": {
+      "precision": 0.8327236326708255,
+      "recall": 0.8435,
+      "f1-score": 0.8325658615037269,
+      "support": 4000.0
+    }
+  },
+  "top_permutation_importance": {
+    "Humidity3pm": 0.11386415966404781,
+    "Pressure3pm": 0.08782340754437708,
+    "WindGustSpeed": 0.035091463523711244,
+    "Sunshine": 0.01651795168670167,
+    "MaxTemp": 0.012135607337380727,
+    "Cloud3pm": 0.009236403945688743,
+    "Pressure9am": 0.004941367747798941,
+    "RainToday": 0.0047349415300234066,
+    "Month": 0.0,
+    "Cloud9am": 0.0
+  },
+  "features": [
+    "Month",
+    "MinTemp",
+    "MaxTemp",
+    "Rainfall",
+    "Evaporation",
+    "Sunshine",
+    "WindGustSpeed",
+    "WindSpeed9am",
+    "WindSpeed3pm",
+    "Humidity9am",
+    "Humidity3pm",
+    "Pressure9am",
+    "Pressure3pm",
+    "Cloud9am",
+    "Cloud3pm",
+    "Temp9am",
+    "Temp3pm",
+    "Location",
+    "WindGustDir",
+    "WindDir9am",
+    "WindDir3pm",
+    "RainToday"
+  ]
+}
